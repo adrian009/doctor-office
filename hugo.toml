@@ -105,20 +105,20 @@ Continuă ulterior cu o experiență de peste 16 ani în Spitalul Județean de U
   # Second About Section (Custom Added)
   [params.about3]
     enable = true
-    title = "Psiholog - Lungan Cristina Elena"
-    image = "./logo.jpeg"
+    title = "Psiholog - Ion Nicoleta Luminița"
+    image = "./psychologist.jpeg"
     content = """
-Cu o experiență de peste 10 ani în domeniul psihologiei și psiho-pedagogiei, oferă suport specializat în evaluarea și consilierea pacienților, contribuind la menținerea și îmbunătățirea echilibrului emoțional.
+Cu o experiență profesională de peste 20 de ani în domeniul psihologiei (inclusiv în practica privată, clinici de specialitate și mediul spitalicesc), oferă suport specializat în evaluare clinică, consiliere și psihoterapie. Printr-o abordare bazată pe empatie și acceptare, sprijină adulții, copiii și familiile în gestionarea dificultăților emoționale, contribuind la restabilirea echilibrului, autocunoaștere și dezvoltare personală.
 """
     [params.about3.skills]
       enable = true
       title = "Servicii oferite:"
       items = [
-        "Testări clinice(PANSS, YMRS, HAM-D, HAM-A, MMSE, TEST CEAS, GAFS, etc.) cu rapoarte de evaluare psihologică",
+        "Evaluare psihologică clinică (pentru adulți și copii)",
         "Consiliere psihologică",
-        "Terapii (de suport imediat, cognitiv-comportamentală, psihodinamică/psihanalitică, centrată pe persoană, de cuplu și familie, prin expunere)",
-        "Eliberare avize psihologice (psihologie clinică, psihologia muncii, psihologia transporturilor)",
-        "Eliberare raport de evaluare psihologică pentru instanță (tutelă)"
+        "Psihoterapie Pozitivă (individuală pentru adulți și copii, de familie)",
+        "Intervenție și suport psihologic pentru gestionarea anxietății, depresiei, pierderilor, problemelor de relaționare și a bolilor acute sau cronice",
+        "Supervizare profesională și formare în Psihoterapie Pozitivă (acreditate CPR și Institutul Wiesbaden)"
       ]
 
 
@@ -126,7 +126,7 @@ Cu o experiență de peste 10 ani în domeniul psihologiei și psiho-pedagogiei,
   [params.about4]
     enable = true
     title = "Asistent medical - Catrina Maria Denisa"
-    image = "./logo.jpeg"
+    image = "./nurse.jpeg"
     content = """
 Cu  experiență de peste 12 ani în domeniul psihiatriei de ambulatoriu și al îngrijirii medico-psihiatrice, asigură suport medical și contribuie la monitorizarea și îngrijirea pacienților.
 """
